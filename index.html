@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Digitune: vocal tuning plugin (VST3)</title>
+  <meta name="description" content="Digitune corrects vocal pitch, chops phrases into syllables and shapes the sound with seven effects. Try the plugin panel right on this page.">
+  <meta name="theme-color" content="#0a1630">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Digitune: vocal tuning plugin (VST3)">
+  <meta property="og:description" content="Pitch correction, Vocal Chop, 37 presets and seven effects in one window.">
+  <meta property="og:url" content="https://efelcus.github.io/digitune-site/">
+  <meta property="og:image" content="https://efelcus.github.io/digitune-site/img/share.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/night-city.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="img/heroine-umbrella.webp" fetchpriority="high">
+  <script type="module" crossorigin src="./assets/index-HMGVV8hl.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BNbuPWDC.css">
+</head>
+<body>
+  <a class="to-main" href="#panel">Go to the plugin panel</a>
+
+  <div class="sky" aria-hidden="true">
+    <div class="still">
+      <img class="still-city" src="img/night-city.webp" width="2016" height="1134" alt="" fetchpriority="high">
+      <img class="still-girl" src="img/heroine-umbrella.webp" width="1296" height="1486" alt="" fetchpriority="high">
+    </div>
+    <canvas></canvas>
+    <div class="veil"></div>
+  </div>
+
+  <header class="top">
+    <a class="mark" href="#top" aria-label="Digitune, back to top">digitune</a>
+    <nav aria-label="Sections">
+      <a href="#tune">Correction</a>
+      <a href="#chop">Vocal Chop</a>
+      <a href="#presets">Presets</a>
+      <a href="#effects">Effects</a>
+      <a href="#looks">Themes</a>
+      <a href="#download">Download</a>
+    </nav>
+    <button class="motion" type="button" aria-pressed="true">Animation</button>
+  </header>
+
+  <main id="top">
+    <section class="story" aria-label="Intro">
+      <div class="pin">
+        <div class="hero">
+          <h1>Autotune for late&#8209;night takes</h1>
+          <p>Digitune guides your voice to the right note, gently like a singer or hard like a robot. A VST3 plugin for macOS and Windows.</p>
+          <div class="actions">
+            <a class="cta" href="#panel">Try the panel</a>
+            <a class="more" href="#download">Download</a>
+          </div>
+        </div>
+        <p class="line line-1">Sometimes a voice drifts off the&nbsp;note.</p>
+        <p class="line line-2">Digitune catches it and gently brings it&nbsp;back.</p>
+        <a class="skip" href="#panel">Skip the intro</a>
+      </div>
+    </section>
+
+    <section class="demo" id="panel" tabindex="-1" aria-label="Interactive plugin panel">
+      <div class="board">
+        <figure class="board-in">
+          <div class="tilt"><i class="side"></i><i class="side"></i><i class="side"></i><div class="plug"></div></div>
+          <figcaption>
+            <div class="turn">
+              <button class="grip" type="button" role="slider" aria-label="Rotate the panel" aria-valuemin="-32" aria-valuemax="32" aria-valuenow="0">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c0-2.8 4-5 9-5s9 2.2 9 5-4 5-9 5m0 0 3-3m-3 3 3 3"/></svg>Drag to rotate
+              </button>
+              <button class="front" type="button" hidden>Face front</button>
+            </div>
+            <p>Interface demo. It shows how the plugin responds but does not process audio. The melody is an example.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="chapters">
+        <div class="gap" aria-hidden="true"></div>
+        <article id="tune" data-chapter="tune">
+          <h2>From a natural voice to a&nbsp;robot</h2>
+          <p>Retune Speed sets how many milliseconds the voice takes to reach the note. Amount sets how strongly it is pulled there. The lilac line is the voice as sung, the ice blue line is the result. When the voice reaches the note, the umbrella lights up.</p>
+          <p>Key and scale decide which notes are allowed. Formant changes the character of the voice and leaves the note alone.</p>
+          <div class="tries"><button type="button" data-try="natural">Natural, 65 ms</button><button type="button" data-try="robot">Robot, 0 ms</button></div>
+        </article>
+        <article id="chop" data-chapter="chop">
+          <h2>Vocal Chop turns a phrase into an&nbsp;instrument</h2>
+          <p>In Phrase mode the plugin records up to eight seconds, cuts them into syllables and plays the slices in time with your song. The sixteen steps under the waveform show which slice comes next.</p>
+          <p>In Live mode it shifts your voice as you sing, up to two octaves up or down.</p>
+          <div class="tries"><button type="button" data-try="shuffle">Shuffle the slices</button><button type="button" data-try="rests">Add rests</button><button type="button" data-try="octave">Octave up, live</button></div>
+        </article>
+        <article id="presets" data-chapter="presets">
+          <h2>Start from 37&nbsp;presets</h2>
+          <p>Nine styles, from Natural to Distorted. Each preset sets the correction, tone and effects, and leaves the key of your song as it is.</p>
+          <p>Search by name, style or effect, and mark your favourites with a heart. Undo and Redo step through your changes, A and B hold two sounds to compare.</p>
+          <div class="tries"><button type="button" data-try="Glass Candy">Glass Candy</button><button type="button" data-try="Dream Haze">Dream Haze</button><button type="button" data-try="Broken Phone">Broken Phone</button></div>
+        </article>
+        <article id="effects" data-chapter="effects">
+          <h2>Seven effects in any&nbsp;order</h2>
+          <p>Drive, Crush, Air, Chorus, Flanger, Delay and Reverb sit in one chain inside the plugin. The light turns an effect on, dragging changes its place in the chain.</p>
+          <p>FX Mix blends the clean voice with the whole chain at once.</p>
+          <div class="tries"><button type="button" data-try="crush">Turn on Crush</button><button type="button" data-try="pingpong">Ping-Pong echo</button><button type="button" data-try="hall">Large hall</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="looks" id="looks" aria-labelledby="looks-title">
+      <div class="looks-text">
+        <h2 id="looks-title">One night, three&nbsp;lights</h2>
+        <p>A theme gives the city, the knobs and the keyboard another light. The sound stays the same.</p>
+        <div class="looks-pick" role="group" aria-label="Plugin theme">
+          <button type="button" data-look="midnight" aria-pressed="true">Midnight</button>
+          <button type="button" data-look="violet" aria-pressed="false">Violet Hour</button>
+          <button type="button" data-look="canal" aria-pressed="false">Canal</button>
+        </div>
+      </div>
+      <div class="looks-view">
+        <img data-look="midnight" class="on" src="img/theme-midnight.webp" width="1600" height="1000" loading="lazy" alt="The plugin window in the Midnight theme: a rainy night city, the heroine with her umbrella and ice blue light">
+        <img data-look="violet" src="img/theme-violet.webp" width="1600" height="1000" loading="lazy" alt="The plugin window in the Violet Hour theme: the same city in violet light">
+        <img data-look="canal" src="img/theme-canal.webp" width="1600" height="1000" loading="lazy" alt="The plugin window in the Canal theme: the same city in muted teal light">
+      </div>
+    </section>
+
+    
+    <section class="download" id="download" aria-labelledby="download-title">
+      <h2 id="download-title">Download Digitune</h2>
+      <div class="packs">
+        <article class="pack">
+          <h3>Windows</h3>
+          <p>Installer (.exe), version 0.1.0, 45&nbsp;MB. VST3 plugin and an optional standalone app.</p>
+          <a class="cta" href="downloads/Digitune-0.1.0-Windows-x64-Setup.exe" download>Download for Windows</a>
+          <h4>System requirements</h4>
+          <ul><li>Windows 10 version 1809 or later</li><li>64-bit Intel or AMD processor</li><li>Administrator rights to install</li></ul>
+          <p>The installer is not signed yet. If SmartScreen appears, choose More info, then Run anyway.</p>
+          <p>Install, plugin loading and uninstall passed on Windows Server 2022. Not yet tested in FL Studio for Windows.</p>
+          <details><summary>SHA-256 checksum</summary><code>4d24637bb27b78b76eca7b350ecace3132385e51f29e9bcb81d03735244a40cf</code></details>
+        </article>
+        <article class="pack">
+          <h3>macOS</h3>
+          <p>Installer (.pkg), version 0.1.0, 18&nbsp;MB. VST3 plugin.</p>
+          <a class="cta" href="downloads/Digitune-0.1.0-macOS-arm64.pkg" download>Download for macOS</a>
+          <h4>System requirements</h4>
+          <ul><li>Mac with Apple silicon (M1 or later)</li><li>macOS 12 or later, macOS 14 or later for voice models</li><li>No support for Intel Macs</li></ul>
+          <p>The installer is not signed with an Apple certificate. If macOS blocks it, open System Settings, Privacy &amp; Security, and press Open Anyway.</p>
+          <p>Plugin loading passed on macOS 27. An earlier build with the previous interface ran in FL Studio 2026, this one has not been tested there yet.</p>
+          <details><summary>SHA-256 checksum</summary><code>b8a8abe9abd7d42f53efd521070ca264d1948d8c0deb5cc70910f80a04e5f09e</code></details>
+        </article>
+      </div>
+      <h3 id="install-title">Install in FL&nbsp;Studio</h3>
+      <ol aria-labelledby="install-title">
+        <li>Close FL&nbsp;Studio and run the installer.</li>
+        <li>Open FL&nbsp;Studio, go to Options, Manage plugins, and press Find installed plugins.</li>
+        <li>In the Mixer, select your vocal track, open an effect slot, choose More plugins and pick Digitune.</li>
+      </ol>
+    </section>
+    
+
+    <section class="finale" id="finale" aria-labelledby="finale-title">
+      <div class="finale-in">
+        <h2 id="finale-title">The city is asleep. Go&nbsp;ahead and&nbsp;sing.</h2>
+        <p>Digitune is a VST3 plugin for Macs with Apple silicon and 64-bit Windows.</p>
+        <a class="cta" data-action href="#panel">Back to the panel</a>
+      </div>
+      <footer>
+        <p>Digitune 0.1.0. The panel on this page shows the interface and does not process audio.</p>
+        <p>VST is a trademark of Steinberg Media Technologies GmbH. FL Studio is a trademark of Image-Line. Digitune is not affiliated with either.</p>
+      </footer>
+    </section>
+  </main>
+
+  <p class="notice" role="status"></p>
+  <noscript><p class="notice open">Turn on JavaScript to try the plugin panel.</p></noscript>
+</body>
+</html>
